@@ -30,7 +30,7 @@ const contactForm = document.getElementById("contactForm");
 const formStatus = document.getElementById("formStatus");
 
 // Replace this with your actual business email address
-const businessEmail = "your-real-email@gmail.com";
+const businessEmail = "ramramanr4@gmail.com";
 
 contactForm.addEventListener("submit", function(event) {
     event.preventDefault();
